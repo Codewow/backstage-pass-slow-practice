@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "id": "backstagepass.slowpractice",
+  "name": "Backstage Pass Slow Practice",
+  "version": "0.1.0",
+  "author": "Codewow",
+  "description": "Practice songs slower than the game allows: song speeds down to 10% in the speed setting before a song and with practice mode's slower/faster. Songs below the game's 75% minimum are offline practice only: no scores, leaderboards, replays, stats, progress or achievements, and never in online rooms.",
+  "website": "https://github.com/Codewow/backstage-pass-slow-practice",
+  "updates": {
+    "github": "Codewow/backstage-pass-slow-practice"
+  },
+  "dependencies": {},
+  "incompatible": [],
+  "plugins": [
+    "plugins/BackstagePass.SlowPractice.dll"
+  ]
+}
