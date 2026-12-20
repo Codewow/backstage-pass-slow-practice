@@ -10,6 +10,11 @@ Practice songs slower than the game allows. The game's song speed stops at **75%
 
 At 75% and above nothing changes: the game's own code runs as usual.
 
+## Screenshot
+
+![Practice mode at 10% speed (Speed: 10 % in the top right).](docs/screenshots/slow-practice-10.png)
+*Practice mode at 10% speed.*
+
 ## Offline only (hard rule)
 
 A song played below the game's minimum is **offline practice**. It never reaches anything online and never touches your

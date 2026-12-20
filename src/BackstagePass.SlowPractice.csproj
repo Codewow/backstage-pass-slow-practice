@@ -5,6 +5,7 @@
     <TargetFramework>net6.0</TargetFramework>
     <AssemblyName>BackstagePass.SlowPractice</AssemblyName>
     <RootNamespace>BackstagePass.SlowPractice</RootNamespace>
+    <Version>0.1.0</Version>
     <LangVersion>latest</LangVersion>
     <Nullable>disable</Nullable>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
