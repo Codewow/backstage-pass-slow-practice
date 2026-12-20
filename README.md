@@ -5,7 +5,8 @@ Practice songs slower than the game allows. The game's song speed stops at **75%
 
 - **Before a song:** each player's modifier panel has a song speed slider. It now goes down to 10%. Values below 75%
   read like `40% (offline)`.
-- **Practice mode:** the in-song slower/faster buttons keep going below 75%, in steps of 5%.
+- **Practice mode (Training):** pause, choose **Select New Section**, then press **Left/Right** on the section list.
+  The speed (top right of the list) now keeps going below 75%, in steps of 5%, down to 10%.
 
 At 75% and above nothing changes: the game's own code runs as usual.
 
